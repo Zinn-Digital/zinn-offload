@@ -7,7 +7,7 @@ Tags: media, cdn, offload, storage, images
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 1.7.3
+Stable tag: 1.7.4
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -31,7 +31,7 @@ Images and video are usually the heaviest thing a WordPress site sends, and the 
 * **One switch to go back.** While **Serve from Zinn® storage** is off, every address stays exactly as WordPress wrote it.
 * **Bring your own bucket.** Attach your own S3-compatible bucket in the Zinn Digital® dashboard; the plugin still never holds a key.
 * **Help without leaking secrets.** A support report shows you the exact, already-redacted contents before anything is sent.
-* **In your language.** Every screen is translated into 57 languages, right-to-left included.
+* **In your language.** Every screen is translated into 58 languages, right-to-left included.
 
 = What it does not do =
 
@@ -103,7 +103,7 @@ Privacy policy: https://zinndigital.com/legal/privacy
 
 == Translations ==
 
-**Every string this plugin adds to your admin is translated into 57 languages** — labels, notices,
+**Every string this plugin adds to your admin is translated into 58 languages** — labels, notices,
 errors and settings, not a subset. The catalogues are bundled in the plugin, so they work as soon
 as you set your site language; there is no separate language pack to install.
 
@@ -180,6 +180,9 @@ Yes. Attach your own S3-compatible bucket in your Zinn Digital® dashboard; the 
 Yes. Filters: `zinn_offload_should_offload` (receives the plugin's own decision, the attachment ID and its metadata; the "Offload new uploads" switch still wins when it is off) and `zinn_offload_files` (can only remove files from the list, never add one). Actions: `zinn_offload_before_upload`, `zinn_offload_file_uploaded` (attachment ID, relative path, local path), `zinn_offload_failed` (attachment ID, the error) and `zinn_offload_attachment_offloaded` (attachment ID, files uploaded, bytes, whether every file made it).
 
 == Changelog ==
+
+= 1.7.4 =
+* The readme states 58 bundled languages (pt_PT, ANS-259; W012).
 
 = 1.7.3 =
 * European Portuguese (pt_PT) translation (ANS-259).
