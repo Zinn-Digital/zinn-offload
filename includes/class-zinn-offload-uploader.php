@@ -354,6 +354,28 @@ class Zinn_Offload_Uploader {
 	}
 
 	/**
+	 * Whether an uploads-relative path sits in a shop's protected downloads folder
+	 * (WooCommerce `woocommerce_uploads`, Easy Digital Downloads `edd`, Download Monitor
+	 * `dlm_uploads`). Pure.
+	 *
+	 * @param string $relative Path relative to the uploads directory.
+	 * @return bool
+	 */
+	public static function is_protected_path( string $relative ): bool {
+		$relative = ltrim( str_replace( '\\', '/', $relative ), './' );
+		foreach ( array( 'woocommerce_uploads', 'edd', 'dlm_uploads' ) as $folder ) {
+			if ( 0 === strpos( $relative, $folder . '/' ) ) {
+				return true;
+			}
+			// WooCommerce and EDD may sit under a year/month directory.
+			if ( 1 === preg_match( '~^\d{4}/\d{2}/' . preg_quote( $folder, '~' ) . '/~', $relative ) ) {
+				return true;
+			}
+		}
+		return false;
+	}
+
+	/**
 	 * Every local file belonging to this attachment, keyed by its path relative to uploads.
 	 *
 	 * @param array<string, mixed> $metadata      The attachment metadata.
@@ -365,6 +387,12 @@ class Zinn_Offload_Uploader {
 		$base     = trailingslashit( (string) $uploads['basedir'] );
 		$original = $this->original_of( $metadata );
 		if ( '' === $original ) {
+			return array();
+		}
+
+		// ⛔ A shop's protected downloads stay on the site, behind the shop's own order check:
+		// at a public storage address a paid file would be free to anyone with the link.
+		if ( self::is_protected_path( $original ) ) {
 			return array();
 		}
 
