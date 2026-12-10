@@ -127,6 +127,8 @@ class Zinn_Offload_Sweeper {
 		// event that survives a settings change is the kind of thing that goes unnoticed
 		// for months.
 		if ( ! zinn_offload_setting( 'sweep_enabled', true ) ) {
+			// Still pick up a dashboard change to the serving switches.
+			$this->report();
 			return 0;
 		}
 
@@ -166,7 +168,10 @@ class Zinn_Offload_Sweeper {
 	 */
 	private function report(): void {
 		$settings = zinn_offload_settings();
-		$this->client->report( (int) $settings['objects'], (int) $settings['bytes'] );
+		$response = $this->client->report( (int) $settings['objects'], (int) $settings['bytes'] );
+		if ( is_array( $response ) ) {
+			Zinn_Offload_Client::apply_platform_settings( $response );
+		}
 	}
 
 	/**

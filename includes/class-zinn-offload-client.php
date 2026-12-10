@@ -95,8 +95,12 @@ class Zinn_Offload_Client {
 		$settings['public_base_url'] = esc_url_raw( (string) ( $body['public_base_url'] ?? '' ) );
 		$settings['rewrite_urls']    = ! empty( $body['rewrite_urls'] );
 		$settings['delete_local']    = ! empty( $body['delete_local'] );
-		$settings['last_error']      = '';
-		$settings['last_checked']    = time();
+		// The platform's values at pairing, so a later dashboard change can be told from a
+		// local edit (see apply_platform_settings()).
+		$settings['platform_rewrite_urls'] = $settings['rewrite_urls'];
+		$settings['platform_delete_local'] = $settings['delete_local'];
+		$settings['last_error']            = '';
+		$settings['last_checked']          = time();
 
 		if ( '' === $settings['token'] ) {
 			return new WP_Error(
@@ -241,6 +245,49 @@ class Zinn_Offload_Client {
 			)
 		);
 		return $this->decode( $response, array( 200 ) );
+	}
+
+	/**
+	 * Adopt a dashboard change to the two serving switches.
+	 *
+	 * Both the dashboard and this site's settings screen can flip `rewrite_urls` and
+	 * `delete_local`. The rule that keeps either from silently undoing the other: a platform
+	 * value is adopted only when it DIFFERS from the platform value this site last saw, so a
+	 * dashboard change reaches the plugin on the next hourly report, while a local edit stands
+	 * until the dashboard changes that switch again. `delete_local` is never left on while
+	 * `rewrite_urls` is off (the settings screen enforces the same pairing).
+	 *
+	 * @param array<string, mixed> $body The decoded /report response.
+	 * @return bool Whether anything was changed.
+	 */
+	public static function apply_platform_settings( array $body ): bool {
+		if ( ! array_key_exists( 'rewrite_urls', $body ) || ! array_key_exists( 'delete_local', $body ) ) {
+			return false;
+		}
+		$settings = zinn_offload_settings();
+		$changed  = false;
+		foreach ( array( 'rewrite_urls', 'delete_local' ) as $key ) {
+			$platform = ! empty( $body[ $key ] );
+			$seen     = $settings[ 'platform_' . $key ] ?? null;
+			if ( $seen === $platform ) {
+				continue;
+			}
+			$settings[ 'platform_' . $key ] = $platform;
+			$changed                        = true;
+			// A site paired before this existed has no last-seen value: record it, and do not
+			// treat the first reading as a change that overrides a local edit.
+			if ( null !== $seen ) {
+				$settings[ $key ] = $platform;
+			}
+		}
+		if ( ! $changed ) {
+			return false;
+		}
+		if ( ! $settings['rewrite_urls'] ) {
+			$settings['delete_local'] = false;
+		}
+		update_option( ZINN_OFFLOAD_OPTION, $settings, false );
+		return true;
 	}
 
 	/**
