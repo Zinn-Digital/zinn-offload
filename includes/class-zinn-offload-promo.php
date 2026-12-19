@@ -565,7 +565,7 @@ final class Zinn_Offload_Promo {
 		}
 
 		$offers[] = array(
-			'url'   => 'https://zinndigital.com/marketplace',
+			'url'   => 'https://zinnhub.com/buy-websites/',
 			'title' => __( 'The Zinn® marketplace', 'zinn-offload' ),
 			'body'  => __( 'Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy.', 'zinn-offload' ),
 		);
