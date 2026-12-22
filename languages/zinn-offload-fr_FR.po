@@ -5,7 +5,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: fr_FR\n"
-"Plural-Forms: nplurals=3; plural=(((((((0 == 0)) && ((((n == 0)) == 0))) && (((n % 1000000) == 0))) && ((0 == 0))) || ((((0 >= 0 && 0 <= 5)) == 0))) ? 1 : ((n == 0) || (n == 1)) ? 0 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(((((((0 == 0)) && ((((n == 0)) == 0))) && (((n % 1000000) == 0))) && ((0 == 0))) || ((((0 >= 0 && 0 <= 5)) == 0))) ? 1 : ((n >= 0 && n <= 1)) ? 0 : 2);\n"
 "X-Domain: zinn-offload\n"
 "X-Generator: scripts/wp-i18n-translate.py\n"
 
@@ -184,21 +184,21 @@ msgstr[0] "%d réglage importé. Les mots de passe et les clés API ne sont jama
 msgstr[1] "%d réglages importés. Les mots de passe et les clés d’API ne sont jamais inclus dans une exportation, veuillez donc les saisir à nouveau."
 msgstr[2] "%d réglages importés. Les mots de passe et les clés d’API ne sont jamais inclus dans une exportation, veuillez donc les saisir à nouveau."
 
-#: includes/class-zinn-offload-client.php:104
+#: includes/class-zinn-offload-client.php:108
 msgid "Zinn Digital® did not return a token. Nothing has been changed on this site."
 msgstr "Zinn Digital® n’a pas renvoyé de jeton. Rien n’a été modifié sur ce site."
 
-#: includes/class-zinn-offload-client.php:281
+#: includes/class-zinn-offload-client.php:337
 msgid "This site is no longer connected to Zinn® media offload. New uploads will stay on this server. Pair it again from your Zinn Digital® dashboard."
 msgstr "Ce site n’est plus connecté au déchargement de médias Zinn®. Les nouveaux téléversements resteront sur ce serveur. Associez-le à nouveau depuis votre tableau de bord Zinn Digital®."
 
 #. translators: %d: HTTP status code returned by the Zinn Digital API.
-#: includes/class-zinn-offload-client.php:289
+#: includes/class-zinn-offload-client.php:345
 #, php-format
 msgid "Zinn Digital® answered with HTTP %d."
 msgstr "Zinn Digital® a répondu avec HTTP %d."
 
-#: includes/class-zinn-offload-client.php:307
+#: includes/class-zinn-offload-client.php:363
 msgid "Disconnected by Zinn Digital®."
 msgstr "Déconnecté par Zinn Digital®."
 
@@ -337,21 +337,93 @@ msgstr "Hébergement Zinn® pour WordPress"
 msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
 msgstr "LiteSpeed, sauvegardes quotidiennes, migration gratuite et un panneau de contrôle conçu pour les personnes qui gèrent plusieurs sites."
 
-#: includes/class-zinn-offload-promo.php:569
-msgid "The Zinn® marketplace"
-msgstr "Le marché Zinn®"
+#: includes/class-zinn-offload-promo.php:572
+msgid "Zinn Hub®: buy and sell websites"
+msgstr "Zinn Hub® : achetez et vendez des sites web"
 
-#: includes/class-zinn-offload-promo.php:570
-msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
-msgstr "Achetez et vendez des sites établis, des domaines et des placements de liens, l’argent étant conservé en toute sécurité jusqu’à ce que les deux parties soient satisfaites."
+#: includes/class-zinn-offload-promo.php:573
+msgid "Buy and sell established websites, online businesses and domains on Zinn Hub®."
+msgstr "Achetez et vendez des sites web établis, des entreprises en ligne et des domaines sur Zinn Hub®."
 
-#: includes/class-zinn-offload-promo.php:617
+#: includes/class-zinn-offload-promo.php:620
 msgid "Zinn Hub® — hire people who do this for a living"
 msgstr "Zinn Hub® — faites appel à des personnes dont c’est le métier"
 
-#: includes/class-zinn-offload-promo.php:618
+#: includes/class-zinn-offload-promo.php:621
 msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
 msgstr "Notre plateforme mondiale de freelances : parcourez plus de 10 000 services prêts à l’emploi proposés par des rédacteurs, des designers, des développeurs et des spécialistes du SEO, ou publiez un projet et recevez leurs offres."
+
+#: includes/class-zinn-offload-promo.php:650
+msgid "SEO Autopilot: done-for-you SEO"
+msgstr "Pilote automatique SEO : votre SEO géré pour vous"
+
+#: includes/class-zinn-offload-promo.php:651
+msgid "Listings, guest posts, links and monthly reports, handled for you."
+msgstr "Annuaires, articles d’invités, liens et rapports mensuels, pris en charge pour vous."
+
+#: includes/class-zinn-offload-promo.php:655
+msgid "AI visibility monitoring"
+msgstr "Surveillance de la visibilité pour l’IA"
+
+#: includes/class-zinn-offload-promo.php:656
+msgid "See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix."
+msgstr "Voyez si ChatGPT, Gemini et d’autres assistants IA recommandent votre site, et ce qu’il faut corriger."
+
+#: includes/class-zinn-offload-promo.php:660
+msgid "RankLume SEO Autopilot"
+msgstr "Pilote automatique SEO de RankLume"
+
+#: includes/class-zinn-offload-promo.php:661
+msgid "Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome."
+msgstr "SEO et visibilité IA clé en main pour vous : inscriptions, liens et mentions IA. Tous les secteurs d’activité sont les bienvenus."
+
+#: includes/class-zinn-offload-promo.php:665
+msgid "Zinn® Campaigns"
+msgstr "Zinn® Campaigns"
+
+#: includes/class-zinn-offload-promo.php:666
+msgid "AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour."
+msgstr "Campagnes e-mail, SMS et WhatsApp par IA, chaque contact dans sa propre langue à son heure la plus propice."
+
+#: includes/class-zinn-offload-promo.php:670
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-offload-promo.php:671
+msgid "Plan, write and publish posts to every social network from one calendar, with AI."
+msgstr "Planifiez, rédigez et publiez des articles sur chaque réseau social à partir d’un seul calendrier, grâce à l’IA."
+
+#: includes/class-zinn-offload-promo.php:675
+msgid "Zinn® Deploy"
+msgstr "Zinn® Deploy"
+
+#: includes/class-zinn-offload-promo.php:676
+msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
+msgstr "Hébergement gratuit d’applications : déployez un dépôt Git ou un conteneur vers une adresse HTTPS en direct avec votre propre domaine."
+
+#: includes/class-zinn-offload-promo.php:680
+msgid "Zinn® cloud servers"
+msgstr "Serveurs cloud Zinn®"
+
+#: includes/class-zinn-offload-promo.php:681
+msgid "Cloud servers with root access, a firewall and DDoS protection."
+msgstr "Serveurs cloud avec accès root, un pare-feu et une protection anti-DDoS."
+
+#: includes/class-zinn-offload-promo.php:685
+msgid "Zinn® domains"
+msgstr "Domaines Zinn®"
+
+#: includes/class-zinn-offload-promo.php:686
+msgid "Register and transfer domains, with DNS managed in the same place."
+msgstr "Enregistrez et transférez des domaines, avec la gestion DNS au même endroit."
+
+#: includes/class-zinn-offload-promo.php:690
+msgid "Best Launch Directories"
+msgstr "Meilleurs répertoires de lancement"
+
+#: includes/class-zinn-offload-promo.php:691
+msgid "Every launch directory in one table, with Domain Rating, traffic, pricing and link type."
+msgstr "Chaque répertoire de lancement dans un seul tableau, avec le Domain Rating, le trafic, les tarifs et le type de lien."
 
 #: includes/class-zinn-offload-settings.php:73
 msgid "Media Offload"
@@ -624,7 +696,7 @@ msgid "The downloaded update failed its integrity check and was not installed."
 msgstr "La mise à jour téléchargée n’a pas passé la vérification d’intégrité et n’a pas été installée."
 
 #. translators: %s: the error message.
-#: includes/class-zinn-offload-uploader.php:282
+#: includes/class-zinn-offload-uploader.php:288
 #, php-format
 msgid "A deleted media file could not be removed from Zinn® storage: %s"
 msgstr "Un fichier multimédia supprimé n’a pas pu être retiré de l’espace de stockage Zinn® : %s"

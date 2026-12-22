@@ -182,21 +182,21 @@ msgid "%d setting imported. Passwords and API keys are never in an export, so en
 msgid_plural "%d settings imported. Passwords and API keys are never in an export, so enter those again."
 msgstr[0] "นำเข้าการตั้งค่าแล้ว %d รายการ รหัสผ่านและคีย์ API จะไม่รวมอยู่ในการส่งออก ดังนั้นโปรดป้อนข้อมูลเหล่านั้นอีกครั้ง"
 
-#: includes/class-zinn-offload-client.php:104
+#: includes/class-zinn-offload-client.php:108
 msgid "Zinn Digital® did not return a token. Nothing has been changed on this site."
 msgstr "Zinn Digital® ไม่ได้ส่งคืนโทเค็น ไม่มีการเปลี่ยนแปลงใดๆ บนไซต์นี้"
 
-#: includes/class-zinn-offload-client.php:281
+#: includes/class-zinn-offload-client.php:337
 msgid "This site is no longer connected to Zinn® media offload. New uploads will stay on this server. Pair it again from your Zinn Digital® dashboard."
 msgstr "ไซต์นี้ไม่ได้เชื่อมต่อกับระบบออฟโหลดสื่อ Zinn® อีกต่อไป การอัปโหลดใหม่จะยังคงอยู่ในเซิร์ฟเวอร์นี้ จับคู่อีกครั้งจากแดชบอร์ด Zinn Digital® ของคุณ"
 
 #. translators: %d: HTTP status code returned by the Zinn Digital API.
-#: includes/class-zinn-offload-client.php:289
+#: includes/class-zinn-offload-client.php:345
 #, php-format
 msgid "Zinn Digital® answered with HTTP %d."
 msgstr "Zinn Digital® ตอบกลับด้วย HTTP %d"
 
-#: includes/class-zinn-offload-client.php:307
+#: includes/class-zinn-offload-client.php:363
 msgid "Disconnected by Zinn Digital®."
 msgstr "ถูกตัดการเชื่อมต่อโดย Zinn Digital®"
 
@@ -335,21 +335,93 @@ msgstr "โฮสติ้ง Zinn® สำหรับ WordPress"
 msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
 msgstr "LiteSpeed, การสำรองข้อมูลรายวัน, การย้ายข้อมูลฟรี และแผงควบคุมที่สร้างขึ้นสำหรับผู้ที่ดูแลเว็บไซต์มากกว่าหนึ่งแห่ง"
 
-#: includes/class-zinn-offload-promo.php:569
-msgid "The Zinn® marketplace"
-msgstr "ตลาด Zinn®"
+#: includes/class-zinn-offload-promo.php:572
+msgid "Zinn Hub®: buy and sell websites"
+msgstr "Zinn Hub®: ซื้อและขายเว็บไซต์"
 
-#: includes/class-zinn-offload-promo.php:570
-msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
-msgstr "ซื้อและขายเว็บไซต์ที่ดำเนินงานอยู่แล้ว โดเมน และตำแหน่งวางลิงก์ โดยเงินจะถูกเก็บไว้อย่างปลอดภัยจนกว่าทั้งสองฝ่ายจะพึงพอใจ"
+#: includes/class-zinn-offload-promo.php:573
+msgid "Buy and sell established websites, online businesses and domains on Zinn Hub®."
+msgstr "ซื้อและขายเว็บไซต์ ธุรกิจออนไลน์ และโดเมนที่ติดตลาดแล้วบน Zinn Hub®"
 
-#: includes/class-zinn-offload-promo.php:617
+#: includes/class-zinn-offload-promo.php:620
 msgid "Zinn Hub® — hire people who do this for a living"
 msgstr "Zinn Hub® — จ้างผู้ที่มีสิ่งนี้เป็นอาชีพเลี้ยงชีพ"
 
-#: includes/class-zinn-offload-promo.php:618
+#: includes/class-zinn-offload-promo.php:621
 msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
 msgstr "ตลาดฟรีแลนซ์ระดับโลกของเรา: เลือกดูบริการสำเร็จรูปกว่า 10,000 รายการจากนักเขียน นักออกแบบ นักพัฒนา และผู้เชี่ยวชาญด้าน SEO หรือโพสต์โครงการเพื่อให้พวกเขายื่นข้อเสนอราคา"
+
+#: includes/class-zinn-offload-promo.php:650
+msgid "SEO Autopilot: done-for-you SEO"
+msgstr "ระบบขับเคลื่อนอัตโนมัติ SEO: SEO ที่จัดการให้คุณแบบเบ็ดเสร็จ"
+
+#: includes/class-zinn-offload-promo.php:651
+msgid "Listings, guest posts, links and monthly reports, handled for you."
+msgstr "รายการลงทะเบียน, โพสต์ของแขก, ลิงก์ และรายงานประจำเดือน จัดการให้เรียบร้อยสำหรับคุณ"
+
+#: includes/class-zinn-offload-promo.php:655
+msgid "AI visibility monitoring"
+msgstr "การติดตามการมองเห็นของ AI"
+
+#: includes/class-zinn-offload-promo.php:656
+msgid "See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix."
+msgstr "ดูว่า ChatGPT, Gemini และผู้ช่วย AI อื่นๆ แนะนำไซต์ของคุณหรือไม่ และมีสิ่งใดที่ต้องแก้ไข"
+
+#: includes/class-zinn-offload-promo.php:660
+msgid "RankLume SEO Autopilot"
+msgstr "ระบบอัตโนมัติ SEO ของ RankLume"
+
+#: includes/class-zinn-offload-promo.php:661
+msgid "Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome."
+msgstr "SEO และการมองเห็นด้วย AI ที่จัดการให้คุณเสร็จสรรพ: รายชื่อธุรกิจ, ลิงก์ และการถูกกล่าวถึงใน AI ยินดีต้อนรับทุกกลุ่มเฉพาะ."
+
+#: includes/class-zinn-offload-promo.php:665
+msgid "Zinn® Campaigns"
+msgstr "Zinn® Campaigns"
+
+#: includes/class-zinn-offload-promo.php:666
+msgid "AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour."
+msgstr "แคมเปญ AI สำหรับอีเมล, SMS และ WhatsApp ทุกผู้ติดต่อในภาษาของตนเอง ในช่วงเวลาที่ดีที่สุด"
+
+#: includes/class-zinn-offload-promo.php:670
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-offload-promo.php:671
+msgid "Plan, write and publish posts to every social network from one calendar, with AI."
+msgstr "วางแผน เขียน และเผยแพร่โพสต์ไปยังทุกโซเชียลเน็ตเวิร์กได้จากปฏิทินเดียว ด้วย AI"
+
+#: includes/class-zinn-offload-promo.php:675
+msgid "Zinn® Deploy"
+msgstr "Zinn® Deploy"
+
+#: includes/class-zinn-offload-promo.php:676
+msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
+msgstr "โฮสติ้งแอปฟรี: ปรับใช้คลัง Git หรือคอนเทนเนอร์ไปยังที่อยู่ HTTPS ที่ใช้งานจริงด้วยโดเมนของคุณเอง"
+
+#: includes/class-zinn-offload-promo.php:680
+msgid "Zinn® cloud servers"
+msgstr "คลาวด์เซิร์ฟเวอร์ Zinn®"
+
+#: includes/class-zinn-offload-promo.php:681
+msgid "Cloud servers with root access, a firewall and DDoS protection."
+msgstr "คลาวด์เซิร์ฟเวอร์พร้อมการเข้าถึงระดับ root, ไฟร์วอลล์ และการป้องกัน DDoS"
+
+#: includes/class-zinn-offload-promo.php:685
+msgid "Zinn® domains"
+msgstr "โดเมน Zinn®"
+
+#: includes/class-zinn-offload-promo.php:686
+msgid "Register and transfer domains, with DNS managed in the same place."
+msgstr "จดทะเบียนและย้ายโดเมน พร้อมจัดการ DNS ได้ในที่เดียวกัน"
+
+#: includes/class-zinn-offload-promo.php:690
+msgid "Best Launch Directories"
+msgstr "ไดเรกทอรีเปิดตัวที่ดีที่สุด"
+
+#: includes/class-zinn-offload-promo.php:691
+msgid "Every launch directory in one table, with Domain Rating, traffic, pricing and link type."
+msgstr "ทุกไดเรกทอรีการเปิดตัวในตารางเดียว พร้อม Domain Rating, ทราฟฟิก, ราคา และประเภทลิงก์"
 
 #: includes/class-zinn-offload-settings.php:73
 msgid "Media Offload"
@@ -620,7 +692,7 @@ msgid "The downloaded update failed its integrity check and was not installed."
 msgstr "การอัปเดตที่ดาวน์โหลดมาไม่ผ่านการตรวจสอบความสมบูรณ์และไม่ได้รับการติดตั้ง"
 
 #. translators: %s: the error message.
-#: includes/class-zinn-offload-uploader.php:282
+#: includes/class-zinn-offload-uploader.php:288
 #, php-format
 msgid "A deleted media file could not be removed from Zinn® storage: %s"
 msgstr "ไม่สามารถลบไฟล์สื่อที่ถูกลบออกจากที่จัดเก็บข้อมูล Zinn® ได้: %s"

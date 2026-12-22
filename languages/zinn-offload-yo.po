@@ -182,21 +182,21 @@ msgid "%d setting imported. Passwords and API keys are never in an export, so en
 msgid_plural "%d settings imported. Passwords and API keys are never in an export, so enter those again."
 msgstr[0] "A ti gbe ètò %d wọlé. Àwọn ọ̀rọ̀-ìgbaniwọlé àti kókó API kì í wà nínú ìgbéjáde rárá, nítorí náà ẹ tún wọn tẹ̀ sii."
 
-#: includes/class-zinn-offload-client.php:104
+#: includes/class-zinn-offload-client.php:108
 msgid "Zinn Digital® did not return a token. Nothing has been changed on this site."
 msgstr "Zinn Digital® kò dá àmì padà. Kò sí ohun tí a yípadà lórí ojú-òpó wẹ́ẹ̀bù yìí."
 
-#: includes/class-zinn-offload-client.php:281
+#: includes/class-zinn-offload-client.php:337
 msgid "This site is no longer connected to Zinn® media offload. New uploads will stay on this server. Pair it again from your Zinn Digital® dashboard."
 msgstr "Aaye yii ko ni asopọ mọ pẹlu gbigbe faili media sita Zinn®. Awọn ikojade titun yoo wa lori olupin yii. So pọ mọ lẹẹkansi lati inu dasibodu Zinn Digital® rẹ."
 
 #. translators: %d: HTTP status code returned by the Zinn Digital API.
-#: includes/class-zinn-offload-client.php:289
+#: includes/class-zinn-offload-client.php:345
 #, php-format
 msgid "Zinn Digital® answered with HTTP %d."
 msgstr "Zinn Digital® dahun pẹlu HTTP %d."
 
-#: includes/class-zinn-offload-client.php:307
+#: includes/class-zinn-offload-client.php:363
 msgid "Disconnected by Zinn Digital®."
 msgstr "Ti ge asopọ nipasẹ Zinn Digital®."
 
@@ -335,21 +335,93 @@ msgstr "Alejo Zinn® fun WordPress"
 msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
 msgstr "LiteSpeed, àwọn àfipamọ́ ojoojúmọ́, ìṣílọ ọ̀fẹ́ àti pánẹ́ẹ̀lì ìṣàkóso tí a kọ́ fún àwọn ènìyàn tí ń ṣiṣẹ́ lórí ojúlé wẹ́ẹ̀bù tó ju ẹyọ kan lọ."
 
-#: includes/class-zinn-offload-promo.php:569
-msgid "The Zinn® marketplace"
-msgstr "Ọjà Zinn®"
+#: includes/class-zinn-offload-promo.php:572
+msgid "Zinn Hub®: buy and sell websites"
+msgstr "Zinn Hub®: ra kí o sì ta àwọn ojúlé wẹ́ẹ̀bù"
 
-#: includes/class-zinn-offload-promo.php:570
-msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
-msgstr "Ra ki o si ta awọn aaye ti a ti fi idi rẹ mulẹ, awọn orukọ ìkànnì ati awọn ibi ifibọ ọna asopọ, pẹlu idaduro owo ni aabo titi ti awọn ẹgbẹ mejeeji yoo fi ni itẹlọrun."
+#: includes/class-zinn-offload-promo.php:573
+msgid "Buy and sell established websites, online businesses and domains on Zinn Hub®."
+msgstr "Ra kí o sì ta àwọn ojúlé wẹ́ẹ̀bù tó ti fẹsẹ̀ múlẹ̀, àwọn iṣowo orí ayélujára àti àwọn Dóméènì lórí Zinn Hub®."
 
-#: includes/class-zinn-offload-promo.php:617
+#: includes/class-zinn-offload-promo.php:620
 msgid "Zinn Hub® — hire people who do this for a living"
 msgstr "Zinn Hub® — gba àwọn ènìyàn tí iṣẹ́ yìí jẹ́ ohun ìgbésí ayé wọn síṣẹ́"
 
-#: includes/class-zinn-offload-promo.php:618
+#: includes/class-zinn-offload-promo.php:621
 msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
 msgstr "Ọjà iṣẹ́-alágbàṣe àgbáyé wa: ṣàwárí àwọn iṣẹ́ tí a ti ṣe tán tí ó ju 10,000 lọ láti ọwọ́ àwọn olùkọ̀wé, àwọn olùṣe àpẹẹrẹ, àwọn olùgbédàgbà àti àwọn amòye SEO, tàbí fi iṣẹ́ kan síta kí o sì jẹ́ kí wọ́n dídìelélórí."
+
+#: includes/class-zinn-offload-promo.php:650
+msgid "SEO Autopilot: done-for-you SEO"
+msgstr "Agbara-idari SEO: SEO ti a ṣe fun yin"
+
+#: includes/class-zinn-offload-promo.php:651
+msgid "Listings, guest posts, links and monthly reports, handled for you."
+msgstr "Àwọn àtòjọ, awọn ifiweranṣẹ alejo, àwọn ọ̀nà ìsopọ̀ àti àwọn ìròyìn oṣooṣù, tí a bójútó fún yín."
+
+#: includes/class-zinn-offload-promo.php:655
+msgid "AI visibility monitoring"
+msgstr "Abojuto ifihan AI"
+
+#: includes/class-zinn-offload-promo.php:656
+msgid "See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix."
+msgstr "Wo bóyá ChatGPT, Gemini àti àwọn olùrànlọ́wọ́ AI mìíràn gbani nímọ̀ràn nípa ojú-òpó rẹ, àti ohun tí o yẹ kí o túnṣe."
+
+#: includes/class-zinn-offload-promo.php:660
+msgid "RankLume SEO Autopilot"
+msgstr "RankLume SEO Atukọ̀-ara-ẹni"
+
+#: includes/class-zinn-offload-promo.php:661
+msgid "Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome."
+msgstr "SEO ati hihan AI ti a ṣe tán fún yín: àwọn àkójọ, àwọn ọ̀nà ìsopọ̀ àti àwọn ìtọ́kasí AI. A gbà gbogbo ẹ̀ka àkànṣe tọwọ́tẹsẹ̀."
+
+#: includes/class-zinn-offload-promo.php:665
+msgid "Zinn® Campaigns"
+msgstr "Zinn® Campaigns"
+
+#: includes/class-zinn-offload-promo.php:666
+msgid "AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour."
+msgstr "Àwọn ìpolongo AI imeeli, SMS àti WhatsApp, olubasọrọ kọ̀ọ̀kan ní èdè tirẹ̀ ní àkókò tí ó dára jùlọ fún un."
+
+#: includes/class-zinn-offload-promo.php:670
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-offload-promo.php:671
+msgid "Plan, write and publish posts to every social network from one calendar, with AI."
+msgstr "Ṣètò, kọ, kí o sì tẹ àwọn àtẹ̀jáde jáde sí gbogbo àwùjọ ayélujára láti inú kàlẹ́ńdà kan ṣoṣo, pẹ̀lú AI."
+
+#: includes/class-zinn-offload-promo.php:675
+msgid "Zinn® Deploy"
+msgstr "Zinn® Deploy"
+
+#: includes/class-zinn-offload-promo.php:676
+msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
+msgstr "Alejo àpù ọ̀fẹ́: gbé ibi ipamọ Git tabi eiyan kan kalẹ si adirẹsi HTTPS laaye pẹlu ààyè tirẹ."
+
+#: includes/class-zinn-offload-promo.php:680
+msgid "Zinn® cloud servers"
+msgstr "Àwọn olupin awọsánmọ̀ Zinn®"
+
+#: includes/class-zinn-offload-promo.php:681
+msgid "Cloud servers with root access, a firewall and DDoS protection."
+msgstr "Àwọn olupin awọsánmọ̀ pẹ̀lú àyè wọlé root, fayawoolu àti ààbò DDoS."
+
+#: includes/class-zinn-offload-promo.php:685
+msgid "Zinn® domains"
+msgstr "Àwọn Dóméènì Zinn®"
+
+#: includes/class-zinn-offload-promo.php:686
+msgid "Register and transfer domains, with DNS managed in the same place."
+msgstr "Forúukọsílẹ̀ kí o sì gbe àwọn dóméènì kọjá, pẹ̀lú ìṣàkóso DNS ní ibi kan náà."
+
+#: includes/class-zinn-offload-promo.php:690
+msgid "Best Launch Directories"
+msgstr "Àwọn Àkójọ Ìfilọ́lẹ̀ Tó Dára Jù Lọ"
+
+#: includes/class-zinn-offload-promo.php:691
+msgid "Every launch directory in one table, with Domain Rating, traffic, pricing and link type."
+msgstr "Gbogbo itọsọna ifilọlẹ ninu tabili kan, pẹlu Domain Rating, ijabọ, iye owó ati iru ọ̀nà ìsopọ̀."
 
 #: includes/class-zinn-offload-settings.php:73
 msgid "Media Offload"
@@ -620,7 +692,7 @@ msgid "The downloaded update failed its integrity check and was not installed."
 msgstr "Ìmúdójúìwọ̀n tí a gbàsílẹ̀ kùn nínú àyẹ̀wò ìdúróṣinṣin rẹ̀, a kò sì fi sípò."
 
 #. translators: %s: the error message.
-#: includes/class-zinn-offload-uploader.php:282
+#: includes/class-zinn-offload-uploader.php:288
 #, php-format
 msgid "A deleted media file could not be removed from Zinn® storage: %s"
 msgstr "Kò le yọ fáìlì amóhùnmáwòrán tí a ti paarẹ kúrò nínú ibi-ìpamọ́ Zinn®: %s"

@@ -5,7 +5,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tg\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Domain: zinn-offload\n"
 "X-Generator: scripts/wp-i18n-translate.py\n"
 
@@ -180,23 +180,24 @@ msgstr "Ин файл аз плагини дигар (%s) содирот шуд�
 #, php-format
 msgid "%d setting imported. Passwords and API keys are never in an export, so enter those again."
 msgid_plural "%d settings imported. Passwords and API keys are never in an export, so enter those again."
-msgstr[0] "%d танзимот ворид карда шуд. Ниҳонвожаҳо ва калидҳои API ҳеҷ гоҳ ба содирот дохил карда намешаванд, бинобар ин лутфан онҳоро дубора ворид кунед."
+msgstr[0] "%d танзимот ворид шуд. Ниҳонвожаҳо ва калидҳои API ҳеҷ гоҳ дар содирот ҷой намегиранд, бинобар ин онҳоро дубора ворид кунед."
+msgstr[1] "%d танзимот ворид карда шуд. Ниҳонвожаҳо ва калидҳои API ҳеҷ гоҳ дар содирот ҷой намегиранд, бинобар ин онҳоро дубора ворид кунед."
 
-#: includes/class-zinn-offload-client.php:104
+#: includes/class-zinn-offload-client.php:108
 msgid "Zinn Digital® did not return a token. Nothing has been changed on this site."
 msgstr "Zinn Digital® токенро барнагардонд. Дар ин сомона чизе тағйир наёфтааст."
 
-#: includes/class-zinn-offload-client.php:281
+#: includes/class-zinn-offload-client.php:337
 msgid "This site is no longer connected to Zinn® media offload. New uploads will stay on this server. Pair it again from your Zinn Digital® dashboard."
 msgstr "Ин сомона дигар ба интиқоли расонаҳои Zinn® пайваст нест. Боргузориҳои нав дар ин сервер боқӣ мемонанд. Онро аз лавҳаи идораи Zinn Digital®-и худ дубора пайваст кунед."
 
 #. translators: %d: HTTP status code returned by the Zinn Digital API.
-#: includes/class-zinn-offload-client.php:289
+#: includes/class-zinn-offload-client.php:345
 #, php-format
 msgid "Zinn Digital® answered with HTTP %d."
 msgstr "Zinn Digital® бо HTTP %d ҷавоб дод."
 
-#: includes/class-zinn-offload-client.php:307
+#: includes/class-zinn-offload-client.php:363
 msgid "Disconnected by Zinn Digital®."
 msgstr "Аз ҷониби Zinn Digital® қатъ карда шуд."
 
@@ -335,21 +336,93 @@ msgstr "Хостинги Zinn® барои WordPress"
 msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
 msgstr "LiteSpeed, нусхабардориҳои эҳтиётии ҳаррӯза, кӯчиши ройгон ва панели идорие, ки барои шахсони зиёда аз як сомонаро идоракунанда сохта шудааст."
 
-#: includes/class-zinn-offload-promo.php:569
-msgid "The Zinn® marketplace"
-msgstr "Бозори Zinn®"
+#: includes/class-zinn-offload-promo.php:572
+msgid "Zinn Hub®: buy and sell websites"
+msgstr "Zinn Hub®: вебгоҳҳоро харед ва фурӯшед"
 
-#: includes/class-zinn-offload-promo.php:570
-msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
-msgstr "Сомонаҳои таъсисшуда, доменҳо ва ҷойгиркунии пайвандҳоро бо нигоҳдории амни маблағ то қонеъ гардидани ҳар ду ҷониб хариду фурӯш кунед."
+#: includes/class-zinn-offload-promo.php:573
+msgid "Buy and sell established websites, online businesses and domains on Zinn Hub®."
+msgstr "Вебгоҳҳои устуворшуда, тиҷоратҳои онлайн ва доменҳоро дар Zinn Hub® харед ва фурӯшед."
 
-#: includes/class-zinn-offload-promo.php:617
+#: includes/class-zinn-offload-promo.php:620
 msgid "Zinn Hub® — hire people who do this for a living"
 msgstr "Zinn Hub® — одамонеро киро кунед, ки ин касби онҳост"
 
-#: includes/class-zinn-offload-promo.php:618
+#: includes/class-zinn-offload-promo.php:621
 msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
 msgstr "Бозори ҷаҳонии фриланси мо: беш аз 10 000 хидмати омодаи нависандагон, тарроҳон, барноманависон ва мутахассисони SEO-ро аз назар гузаронед, ё лоиҳаеро нашр кунед ва ба онҳо имкон диҳед, ки нархнома пешниҳод кунанд."
+
+#: includes/class-zinn-offload-promo.php:650
+msgid "SEO Autopilot: done-for-you SEO"
+msgstr "Автопилоти SEO: SEO-и барои шумо омодашуда"
+
+#: includes/class-zinn-offload-promo.php:651
+msgid "Listings, guest posts, links and monthly reports, handled for you."
+msgstr "Феҳристҳо, навиштаҳои меҳмон, пайвандҳо ва ҳисоботҳои моҳона, барои шумо идора карда мешаванд."
+
+#: includes/class-zinn-offload-promo.php:655
+msgid "AI visibility monitoring"
+msgstr "Мониторинги намоёнии зеҳни сунъӣ"
+
+#: includes/class-zinn-offload-promo.php:656
+msgid "See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix."
+msgstr "Бубинед, ки оё ChatGPT, Gemini ва дигар ёрдамчиёни AI сомонаи шуморо тавсия медиҳанд ва чиро ислоҳ бояд кард."
+
+#: includes/class-zinn-offload-promo.php:660
+msgid "RankLume SEO Autopilot"
+msgstr "Автопилоти SEO-и RankLume"
+
+#: includes/class-zinn-offload-promo.php:661
+msgid "Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome."
+msgstr "SEO ва намоёнии AI-и барои шумо омодашуда: феҳристҳо, пайвандҳо ва ёдовариҳои AI. Ҳама гуна соҳа пазируфта мешавад."
+
+#: includes/class-zinn-offload-promo.php:665
+msgid "Zinn® Campaigns"
+msgstr "Zinn® Campaigns"
+
+#: includes/class-zinn-offload-promo.php:666
+msgid "AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour."
+msgstr "Маъракаҳои AI барои почтаи электронӣ, SMS ва WhatsApp, ҳар як мухотиб бо забони худаш дар беҳтарин вақт."
+
+#: includes/class-zinn-offload-promo.php:670
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-offload-promo.php:671
+msgid "Plan, write and publish posts to every social network from one calendar, with AI."
+msgstr "Бо ёрии AI аз як тақвим барои ҳар як шабакаи иҷтимоӣ паёмҳоро нақшагирӣ кунед, нависед ва нашр намоед."
+
+#: includes/class-zinn-offload-promo.php:675
+msgid "Zinn® Deploy"
+msgstr "Zinn® Deploy"
+
+#: includes/class-zinn-offload-promo.php:676
+msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
+msgstr "Хостинги ройгони барнома: анбори Git ё контейнерро дар суроғаи мустақими HTTPS бо домени худ ҷойгир кунед."
+
+#: includes/class-zinn-offload-promo.php:680
+msgid "Zinn® cloud servers"
+msgstr "Серверҳои абрии Zinn®"
+
+#: includes/class-zinn-offload-promo.php:681
+msgid "Cloud servers with root access, a firewall and DDoS protection."
+msgstr "Серверҳои абрӣ бо дастрасии root, сипари шабакавӣ ва муҳофизати DDoS."
+
+#: includes/class-zinn-offload-promo.php:685
+msgid "Zinn® domains"
+msgstr "Доменҳои Zinn®"
+
+#: includes/class-zinn-offload-promo.php:686
+msgid "Register and transfer domains, with DNS managed in the same place."
+msgstr "Доменҳоро ба қайд гиред ва интиқол диҳед, дар як ҷо бо идоракунии DNS."
+
+#: includes/class-zinn-offload-promo.php:690
+msgid "Best Launch Directories"
+msgstr "Беҳтарин феҳристҳои оғоз"
+
+#: includes/class-zinn-offload-promo.php:691
+msgid "Every launch directory in one table, with Domain Rating, traffic, pricing and link type."
+msgstr "Ҳар як феҳристи роҳандозӣ дар як ҷадвал, бо Domain Rating, трафик, нархгузорӣ ва намуди пайванд."
 
 #: includes/class-zinn-offload-settings.php:73
 msgid "Media Offload"
@@ -464,6 +537,7 @@ msgstr "Ин сомона ҳоло ба анбори Zinn® пайваст на�
 msgid "%d attachment moved."
 msgid_plural "%d attachments moved."
 msgstr[0] "%d замима интиқол дода шуд."
+msgstr[1] "%d замима интиқол дода шуд."
 
 #: includes/class-zinn-offload-settings.php:258
 msgid "This site is not connected to Zinn® storage."
@@ -620,7 +694,7 @@ msgid "The downloaded update failed its integrity check and was not installed."
 msgstr "Навсозии боргиришуда аз санҷиши бутунии худ нагузашт ва насб нашуд."
 
 #. translators: %s: the error message.
-#: includes/class-zinn-offload-uploader.php:282
+#: includes/class-zinn-offload-uploader.php:288
 #, php-format
 msgid "A deleted media file could not be removed from Zinn® storage: %s"
 msgstr "Файли медиаи нестшударо аз анбори Zinn® нест кардан имконнопазир буд: %s"

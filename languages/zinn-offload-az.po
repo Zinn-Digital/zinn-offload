@@ -183,21 +183,21 @@ msgid_plural "%d settings imported. Passwords and API keys are never in an expor
 msgstr[0] "%d parametr idxal edildi. Şifrələr və API açarları heç vaxt ixrac faylında olmur, ona görə də onları yenidən daxil edin."
 msgstr[1] "%d parametr idxal edildi. Parollar və API açarları heç vaxt ixrac faylında olmur, ona görə də onları yenidən daxil edin."
 
-#: includes/class-zinn-offload-client.php:104
+#: includes/class-zinn-offload-client.php:108
 msgid "Zinn Digital® did not return a token. Nothing has been changed on this site."
 msgstr "Zinn Digital® token qaytarmadı. Bu saytda heç nə dəyişdirilmədi."
 
-#: includes/class-zinn-offload-client.php:281
+#: includes/class-zinn-offload-client.php:337
 msgid "This site is no longer connected to Zinn® media offload. New uploads will stay on this server. Pair it again from your Zinn Digital® dashboard."
 msgstr "Bu sayt artıq Zinn® media boşaldılmasına qoşulmayıb. Yeni yükləmələr bu serverdə qalacaq. Onu Zinn Digital® idarəetmə panelinizdən yenidən qoşun."
 
 #. translators: %d: HTTP status code returned by the Zinn Digital API.
-#: includes/class-zinn-offload-client.php:289
+#: includes/class-zinn-offload-client.php:345
 #, php-format
 msgid "Zinn Digital® answered with HTTP %d."
 msgstr "Zinn Digital® HTTP %d ilə cavab verdi."
 
-#: includes/class-zinn-offload-client.php:307
+#: includes/class-zinn-offload-client.php:363
 msgid "Disconnected by Zinn Digital®."
 msgstr "Zinn Digital® tərəfindən bağlantı kəsildi."
 
@@ -336,21 +336,93 @@ msgstr "WordPress üçün Zinn® hostinqi"
 msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
 msgstr "LiteSpeed, gündəlik nüsxələmə, pulsuz köçürülmə və birdən çox saytı idarə edən insanlar üçün hazırlanmış idarəetmə paneli."
 
-#: includes/class-zinn-offload-promo.php:569
-msgid "The Zinn® marketplace"
-msgstr "Zinn® bazarı"
+#: includes/class-zinn-offload-promo.php:572
+msgid "Zinn Hub®: buy and sell websites"
+msgstr "Zinn Hub®: veb-saytlar alın və satın"
 
-#: includes/class-zinn-offload-promo.php:570
-msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
-msgstr "Hər iki tərəf razı qalana qədər vəsait təhlükəsiz şəkildə saxlanılmaqla formalaşmış saytları, domenləri və keçid yerləşdirmələrini alın və satın."
+#: includes/class-zinn-offload-promo.php:573
+msgid "Buy and sell established websites, online businesses and domains on Zinn Hub®."
+msgstr "Zinn Hub® üzərindən formalaşmış veb-saytlar, onlayn bizneslər və domenlər alıb-satın."
 
-#: includes/class-zinn-offload-promo.php:617
+#: includes/class-zinn-offload-promo.php:620
 msgid "Zinn Hub® — hire people who do this for a living"
 msgstr "Zinn Hub® — bu işi peşəkar olaraq görən insanları işə götürün"
 
-#: includes/class-zinn-offload-promo.php:618
+#: includes/class-zinn-offload-promo.php:621
 msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
 msgstr "Qlobal frilans bazarımız: yazıçılar, dizaynerlər, tərtibatçılar və SEO mütəxəssislərindən 10 000-dən çox hazır xidmətə nəzər salın və ya layihə yerləşdirərək təklif vermələrinə imkan yaradın."
+
+#: includes/class-zinn-offload-promo.php:650
+msgid "SEO Autopilot: done-for-you SEO"
+msgstr "SEO Autopilot: sizin üçün hazırlanmış SEO"
+
+#: includes/class-zinn-offload-promo.php:651
+msgid "Listings, guest posts, links and monthly reports, handled for you."
+msgstr "Siyahılar, qonaq yazıları, keçidlər və aylıq hesabatlar sizin üçün idarə olunur."
+
+#: includes/class-zinn-offload-promo.php:655
+msgid "AI visibility monitoring"
+msgstr "Sİ görünürlüyünün monitorinqi"
+
+#: includes/class-zinn-offload-promo.php:656
+msgid "See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix."
+msgstr "ChatGPT, Gemini və digər AI köməkçilərinin saytınızı tövsiyə edib-etmədiyini və nəyi düzəltməli olduğunuzu görün."
+
+#: includes/class-zinn-offload-promo.php:660
+msgid "RankLume SEO Autopilot"
+msgstr "RankLume SEO Avtopilot"
+
+#: includes/class-zinn-offload-promo.php:661
+msgid "Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome."
+msgstr "Sizin üçün hazır SEO və süni intellekt görünürlüğü: siyahılar, keçidlər və süni intellekt qeydləri. İstənilən sahə qəbul edilir."
+
+#: includes/class-zinn-offload-promo.php:665
+msgid "Zinn® Campaigns"
+msgstr "Zinn® Campaigns"
+
+#: includes/class-zinn-offload-promo.php:666
+msgid "AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour."
+msgstr "AI e-poçt, SMS və WhatsApp kampaniyaları, hər bir əlaqə öz dilində və onun üçün ən uyğun vaxtda."
+
+#: includes/class-zinn-offload-promo.php:670
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-offload-promo.php:671
+msgid "Plan, write and publish posts to every social network from one calendar, with AI."
+msgstr "AI ilə bir təqvimdən bütün sosial şəbəkələr üçün yazıları planlaşdırın, yazın və dərc edin."
+
+#: includes/class-zinn-offload-promo.php:675
+msgid "Zinn® Deploy"
+msgstr "Zinn® Deploy"
+
+#: includes/class-zinn-offload-promo.php:676
+msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
+msgstr "Pulsuz tətbiq hostinqi: Git repozitoriyasını və ya konteyneri öz domeniniz ilə canlı HTTPS ünvanına yerləşdirin."
+
+#: includes/class-zinn-offload-promo.php:680
+msgid "Zinn® cloud servers"
+msgstr "Zinn® bulud serverləri"
+
+#: includes/class-zinn-offload-promo.php:681
+msgid "Cloud servers with root access, a firewall and DDoS protection."
+msgstr "root girişi, fayrvol və DDoS mühafizəsi olan bulud serverləri."
+
+#: includes/class-zinn-offload-promo.php:685
+msgid "Zinn® domains"
+msgstr "Zinn® domenləri"
+
+#: includes/class-zinn-offload-promo.php:686
+msgid "Register and transfer domains, with DNS managed in the same place."
+msgstr "Domenləri qeydiyyatdan keçirin və köçürün, DNS isə eyni yerdə idarə olunur."
+
+#: includes/class-zinn-offload-promo.php:690
+msgid "Best Launch Directories"
+msgstr "Ən yaxşı buraxılış qovluqları"
+
+#: includes/class-zinn-offload-promo.php:691
+msgid "Every launch directory in one table, with Domain Rating, traffic, pricing and link type."
+msgstr "Domain Rating, trafik, qiymətlər və keçid növü ilə hər bir buraxılış kataloqu bir cədvəldə."
 
 #: includes/class-zinn-offload-settings.php:73
 msgid "Media Offload"
@@ -622,7 +694,7 @@ msgid "The downloaded update failed its integrity check and was not installed."
 msgstr "Yüklənmiş yenilənmə bütövlük yoxlamasından keçmədi və quraşdırılmadı."
 
 #. translators: %s: the error message.
-#: includes/class-zinn-offload-uploader.php:282
+#: includes/class-zinn-offload-uploader.php:288
 #, php-format
 msgid "A deleted media file could not be removed from Zinn® storage: %s"
 msgstr "Silinmiş media faylı Zinn® yaddaşından silinə bilmədi: %s"

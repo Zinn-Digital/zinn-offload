@@ -183,21 +183,21 @@ msgid_plural "%d settings imported. Passwords and API keys are never in an expor
 msgstr[0] "%d habayn ayaa la soo dejiyay. Erayada sirta ah iyo furayaasha API waligood kuma jiraan xogta la dhoofiyo, markaa fadlan mar kale geli."
 msgstr[1] "%d habayn ayaa la soo dejiyay. Erayada sirta ah iyo furayaasha API waligood kuma jiraan dhoofinta, markaa dib u geli kuwaas."
 
-#: includes/class-zinn-offload-client.php:104
+#: includes/class-zinn-offload-client.php:108
 msgid "Zinn Digital® did not return a token. Nothing has been changed on this site."
 msgstr "Zinn Digital® ma soo celin calaamad. Waxba lagama beddelin boggan."
 
-#: includes/class-zinn-offload-client.php:281
+#: includes/class-zinn-offload-client.php:337
 msgid "This site is no longer connected to Zinn® media offload. New uploads will stay on this server. Pair it again from your Zinn Digital® dashboard."
 msgstr "Boggan kuma xiriirsana Zinn® wareejinta warbaahinta. Soo-gelinta cusub waxay ku sii jiri doonaan serfer-kan. Mar labaad kaga lammaanee koontaroolkaaga Zinn Digital®."
 
 #. translators: %d: HTTP status code returned by the Zinn Digital API.
-#: includes/class-zinn-offload-client.php:289
+#: includes/class-zinn-offload-client.php:345
 #, php-format
 msgid "Zinn Digital® answered with HTTP %d."
 msgstr "Zinn Digital® wuxuu kaga jawaabay HTTP %d."
 
-#: includes/class-zinn-offload-client.php:307
+#: includes/class-zinn-offload-client.php:363
 msgid "Disconnected by Zinn Digital®."
 msgstr "Waxaa gooyay Zinn Digital®."
 
@@ -336,21 +336,93 @@ msgstr "Martigelinta Zinn® ee WordPress"
 msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
 msgstr "LiteSpeed, keydinta xogta maalinlaha ah, wareejin bilaash ah iyo qaybta maamulka oo loo dhisay dadka maamula wax ka badan hal goob."
 
-#: includes/class-zinn-offload-promo.php:569
-msgid "The Zinn® marketplace"
-msgstr "Suuqa Zinn®"
+#: includes/class-zinn-offload-promo.php:572
+msgid "Zinn Hub®: buy and sell websites"
+msgstr "Zinn Hub®: iibso oo iibi bogagga internetka"
 
-#: includes/class-zinn-offload-promo.php:570
-msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
-msgstr "Iibso oo iibi goobaha dhisan, magacyada domain-ka iyo meelaynta xiriiriyaha, iyadoo lacagta si ammaan ah loo hayo ilaa labada dhinacba ay ku qancaan."
+#: includes/class-zinn-offload-promo.php:573
+msgid "Buy and sell established websites, online businesses and domains on Zinn Hub®."
+msgstr "Ku iibso oo ku iibi bogagga internetka ee dhisan, meheradaha khadka tooska ah iyo domenyada Zinn Hub®."
 
-#: includes/class-zinn-offload-promo.php:617
+#: includes/class-zinn-offload-promo.php:620
 msgid "Zinn Hub® — hire people who do this for a living"
 msgstr "Zinn Hub® — shaqaalayso dad shaqadoodu tahay arrintan"
 
-#: includes/class-zinn-offload-promo.php:618
+#: includes/class-zinn-offload-promo.php:621
 msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
 msgstr "Suuqayaga caalamiga ah ee xorta ah: baadh in ka badan 10,000 oo adeegyo diyaarsan oo ka yimid qorayaasha, naqshadeeyayaasha, horumariyayaasha iyo khubarada SEO, ama dheji mashruuc oo u oggolow inay dalab ku soo gudbiyaan."
+
+#: includes/class-zinn-offload-promo.php:650
+msgid "SEO Autopilot: done-for-you SEO"
+msgstr "SEO Autopilot: SEO laguu sameeyay"
+
+#: includes/class-zinn-offload-promo.php:651
+msgid "Listings, guest posts, links and monthly reports, handled for you."
+msgstr "Liisaska, qoraallada martida, xiriirinta iyo warbixinnada bil kasta, adigaa lagaa maareeyay."
+
+#: includes/class-zinn-offload-promo.php:655
+msgid "AI visibility monitoring"
+msgstr "Kormeerka muuqaalka AI"
+
+#: includes/class-zinn-offload-promo.php:656
+msgid "See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix."
+msgstr "Eeg haddii ChatGPT, Gemini iyo kaaliyayaasha kale ee AI ay ku taliyaan boggaaga, iyo waxa la hagaajinayo."
+
+#: includes/class-zinn-offload-promo.php:660
+msgid "RankLume SEO Autopilot"
+msgstr "RankLume SEO Duuliye toos ah"
+
+#: includes/class-zinn-offload-promo.php:661
+msgid "Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome."
+msgstr "SEO iyo muuqashada AI ee laguu diyaariyay: liisaska, xiriirinta iyo xusida AI. Qayb kasta oo suuq ah waa la soo dhoweynayaa."
+
+#: includes/class-zinn-offload-promo.php:665
+msgid "Zinn® Campaigns"
+msgstr "Zinn® Campaigns"
+
+#: includes/class-zinn-offload-promo.php:666
+msgid "AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour."
+msgstr "Ololaha AI ee iimayl, SMS iyo WhatsApp, xiriir kasta oo ku qoran luqaddiisa xilliga ugu habboon."
+
+#: includes/class-zinn-offload-promo.php:670
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-offload-promo.php:671
+msgid "Plan, write and publish posts to every social network from one calendar, with AI."
+msgstr "Qorshee, qor oo ku daabac qoraallada bar kasta oo bulsho hal jadwal dhexdiisa, adoo adeegsanaya AI."
+
+#: includes/class-zinn-offload-promo.php:675
+msgid "Zinn® Deploy"
+msgstr "Zinn® Deploy"
+
+#: includes/class-zinn-offload-promo.php:676
+msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
+msgstr "Martigelinta app-ka ee bilaashka ah: geey meel kaydinta Git ah ama weel cinwaan toos ah oo HTTPS ah adoo adeegsanaya domain-kaaga."
+
+#: includes/class-zinn-offload-promo.php:680
+msgid "Zinn® cloud servers"
+msgstr "Adeeg bixiyeyaasha daruuraha ee Zinn®"
+
+#: includes/class-zinn-offload-promo.php:681
+msgid "Cloud servers with root access, a firewall and DDoS protection."
+msgstr "Adeeg bixiyeyaasha daruuraha oo wata gelitaanka root, darbbiga dabka iyo ilaalinta DDoS."
+
+#: includes/class-zinn-offload-promo.php:685
+msgid "Zinn® domains"
+msgstr "Domenyada Zinn®"
+
+#: includes/class-zinn-offload-promo.php:686
+msgid "Register and transfer domains, with DNS managed in the same place."
+msgstr "Diiwaangeli oo wareeji domenyada, iyadoo maamulka DNS-ka lagu hayo isla meesha."
+
+#: includes/class-zinn-offload-promo.php:690
+msgid "Best Launch Directories"
+msgstr "Fayl-galka Furitaanka ee ugu Fiican"
+
+#: includes/class-zinn-offload-promo.php:691
+msgid "Every launch directory in one table, with Domain Rating, traffic, pricing and link type."
+msgstr "Hagaha daahfurka kasta oo ku jira hal jadwal, oo leh Domain Rating, taraafikada, qiimaha iyo nooca xiriiriyaha."
 
 #: includes/class-zinn-offload-settings.php:73
 msgid "Media Offload"
@@ -622,7 +694,7 @@ msgid "The downloaded update failed its integrity check and was not installed."
 msgstr "Cusboonaysiinta la soo dejiyay kuma guulaysan hubinta saxnimada lamana rakibin."
 
 #. translators: %s: the error message.
-#: includes/class-zinn-offload-uploader.php:282
+#: includes/class-zinn-offload-uploader.php:288
 #, php-format
 msgid "A deleted media file could not be removed from Zinn® storage: %s"
 msgstr "Fayl warbaahineed oo la tirtiray lagama saari karin kaydka Zinn®: %s"

@@ -183,21 +183,21 @@ msgid_plural "%d settings imported. Passwords and API keys are never in an expor
 msgstr[0] "%d સેટિંગ આયાત કરવામાં આવ્યું. પાસવર્ડ અને API કી ક્યારેય નિકાસમાં હોતા નથી, તેથી કૃપા કરીને તેને ફરીથી દાખલ કરો."
 msgstr[1] "%d સેટિંગ્સ આયાત કરવામાં આવી છે. પાસવર્ડ અને API કી ક્યારેય નિકાસમાં હોતા નથી, તેથી કૃપા કરીને તેને ફરીથી દાખલ કરો."
 
-#: includes/class-zinn-offload-client.php:104
+#: includes/class-zinn-offload-client.php:108
 msgid "Zinn Digital® did not return a token. Nothing has been changed on this site."
 msgstr "Zinn Digital® એ ટોકન પરત કર્યો નથી. આ સાઇટ પર કંઈપણ બદલાયું નથી."
 
-#: includes/class-zinn-offload-client.php:281
+#: includes/class-zinn-offload-client.php:337
 msgid "This site is no longer connected to Zinn® media offload. New uploads will stay on this server. Pair it again from your Zinn Digital® dashboard."
 msgstr "આ સાઇટ હવે Zinn® મીડિયા ઑફલોડ સાથે જોડાયેલ નથી. નવા અપલોડ આ સર્વર પર રહેશે. તેને તમારા Zinn Digital® ડેશબોર્ડ પરથી ફરીથી જોડી બનાવો."
 
 #. translators: %d: HTTP status code returned by the Zinn Digital API.
-#: includes/class-zinn-offload-client.php:289
+#: includes/class-zinn-offload-client.php:345
 #, php-format
 msgid "Zinn Digital® answered with HTTP %d."
 msgstr "Zinn Digital® એ HTTP %d સાથે જવાબ આપ્યો."
 
-#: includes/class-zinn-offload-client.php:307
+#: includes/class-zinn-offload-client.php:363
 msgid "Disconnected by Zinn Digital®."
 msgstr "Zinn Digital® દ્વારા ડિસ્કનેક્ટ થયેલ છે."
 
@@ -336,21 +336,93 @@ msgstr "WordPress માટે Zinn® હોસ્ટિંગ"
 msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
 msgstr "LiteSpeed, દૈનિક બેકઅપ, મફત સ્થળાંતર અને એક કરતાં વધુ સાઇટ ચલાવતા લોકો માટે બનાવેલ કંટ્રોલ પેનલ."
 
-#: includes/class-zinn-offload-promo.php:569
-msgid "The Zinn® marketplace"
-msgstr "Zinn® માર્કેટપ્લેસ"
+#: includes/class-zinn-offload-promo.php:572
+msgid "Zinn Hub®: buy and sell websites"
+msgstr "Zinn Hub®: વેબસાઇટ્સ ખરીદો અને વેચો"
 
-#: includes/class-zinn-offload-promo.php:570
-msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
-msgstr "બંને પક્ષો સંતુષ્ટ ન થાય ત્યાં સુધી નાણાં સુરક્ષિત રાખીને સ્થાપિત સાઇટ્સ, ડોમેન અને લિંક પ્લેસમેન્ટ ખરીદો અને વેચો."
+#: includes/class-zinn-offload-promo.php:573
+msgid "Buy and sell established websites, online businesses and domains on Zinn Hub®."
+msgstr "Zinn Hub® પર સ્થાપિત વેબસાઇટ્સ, ઑનલાઇન વ્યવસાયો અને ડોમેન્સ ખરીદો અને વેચો."
 
-#: includes/class-zinn-offload-promo.php:617
+#: includes/class-zinn-offload-promo.php:620
 msgid "Zinn Hub® — hire people who do this for a living"
 msgstr "Zinn Hub® — એવા લોકોને ભાડે રાખો જેઓ આજીવિકા માટે આ કામ કરે છે"
 
-#: includes/class-zinn-offload-promo.php:618
+#: includes/class-zinn-offload-promo.php:621
 msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
 msgstr "અમારું ગ્લોબલ ફ્રીલાન્સ માર્કેટપ્લેસ: લેખકો, ડિઝાઇનરો, ડેવલપર્સ અને SEO નિષ્ણાતો પાસેથી 10,000 થી વધુ તૈયાર સેવાઓ બ્રાઉઝ કરો, અથવા પ્રોજેક્ટ પોસ્ટ કરો અને તેમને બિડ કરવા દો."
+
+#: includes/class-zinn-offload-promo.php:650
+msgid "SEO Autopilot: done-for-you SEO"
+msgstr "SEO ઑટોપાઇલટ: તમારા માટે તૈયાર SEO"
+
+#: includes/class-zinn-offload-promo.php:651
+msgid "Listings, guest posts, links and monthly reports, handled for you."
+msgstr "યાદીઓ, મહેમાન પોસ્ટ્સ, લિંક્સ અને માસિક અહેવાલો, તમારા માટે સંભાળવામાં આવે છે."
+
+#: includes/class-zinn-offload-promo.php:655
+msgid "AI visibility monitoring"
+msgstr "AI દૃશ્યતા મોનિટરિંગ"
+
+#: includes/class-zinn-offload-promo.php:656
+msgid "See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix."
+msgstr "જુઓ કે ChatGPT, Gemini અને અન્ય AI સહાયકો તમારી સાઇટની ભલામણ કરે છે કે નહીં, અને શું સુધારવું."
+
+#: includes/class-zinn-offload-promo.php:660
+msgid "RankLume SEO Autopilot"
+msgstr "RankLume SEO ઑટોપાઇલટ"
+
+#: includes/class-zinn-offload-promo.php:661
+msgid "Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome."
+msgstr "તમારા માટે સંપૂર્ણ તૈયાર SEO અને AI વિઝિબિલિટી: લિસ્ટિંગ્સ, લિંક્સ અને AI ઉલ્લેખો. કોઈપણ ક્ષેત્રનું સ્વાગત છે."
+
+#: includes/class-zinn-offload-promo.php:665
+msgid "Zinn® Campaigns"
+msgstr "Zinn® Campaigns"
+
+#: includes/class-zinn-offload-promo.php:666
+msgid "AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour."
+msgstr "AI ઇમેઇલ, SMS અને WhatsApp ઝુંબેશો, દરેક સંપર્ક પોતાની ભાષામાં અને તેમના માટે શ્રેષ્ઠ સમયે."
+
+#: includes/class-zinn-offload-promo.php:670
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-offload-promo.php:671
+msgid "Plan, write and publish posts to every social network from one calendar, with AI."
+msgstr "AI સાથે એક જ કેલેન્ડર પરથી દરેક સોશિયલ નેટવર્ક માટે પોસ્ટનું આયોજન કરો, લખો અને પ્રકાશિત કરો."
+
+#: includes/class-zinn-offload-promo.php:675
+msgid "Zinn® Deploy"
+msgstr "Zinn® Deploy"
+
+#: includes/class-zinn-offload-promo.php:676
+msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
+msgstr "મફત એપ હોસ્ટિંગ: તમારા પોતાના ડોમેઇન સાથે જીવંત HTTPS સરનામાં પર Git રિપોઝીટરી અથવા કન્ટેનર ગોઠવો."
+
+#: includes/class-zinn-offload-promo.php:680
+msgid "Zinn® cloud servers"
+msgstr "Zinn® ક્લાઉડ સર્વર્સ"
+
+#: includes/class-zinn-offload-promo.php:681
+msgid "Cloud servers with root access, a firewall and DDoS protection."
+msgstr "root ઍક્સેસ, ફાયરવોલ અને DDoS સુરક્ષા સાથેના ક્લાઉડ સર્વર્સ."
+
+#: includes/class-zinn-offload-promo.php:685
+msgid "Zinn® domains"
+msgstr "Zinn® ડોમેન્સ"
+
+#: includes/class-zinn-offload-promo.php:686
+msgid "Register and transfer domains, with DNS managed in the same place."
+msgstr "ડોમેન્સ નોંધણી અને ટ્રાન્સફર કરો, DNS સંચાલન એક જ જગ્યાએ ઉપલબ્ધ છે."
+
+#: includes/class-zinn-offload-promo.php:690
+msgid "Best Launch Directories"
+msgstr "શ્રેષ્ઠ લૉન્ચ ડિરેક્ટરીઓ"
+
+#: includes/class-zinn-offload-promo.php:691
+msgid "Every launch directory in one table, with Domain Rating, traffic, pricing and link type."
+msgstr "Domain Rating, ટ્રાફિક, કિંમતો અને લિંકના પ્રકાર સાથે, દરેક લોન્ચ ડિરેક્ટરી એક કોષ્ટકમાં."
 
 #: includes/class-zinn-offload-settings.php:73
 msgid "Media Offload"
@@ -622,7 +694,7 @@ msgid "The downloaded update failed its integrity check and was not installed."
 msgstr "ડાઉનલોડ કરેલ અપડેટ તેની અખંડિતતા ચકાસણીમાં નિષ્ફળ રહ્યું અને ઇન્સ્ટોલ કરવામાં આવ્યું નથી."
 
 #. translators: %s: the error message.
-#: includes/class-zinn-offload-uploader.php:282
+#: includes/class-zinn-offload-uploader.php:288
 #, php-format
 msgid "A deleted media file could not be removed from Zinn® storage: %s"
 msgstr "કાઢી નાખેલી મીડિયા ફાઇલને Zinn® સ્ટોરેજમાંથી દૂર કરી શકાઈ નથી: %s"
