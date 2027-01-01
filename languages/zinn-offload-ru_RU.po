@@ -398,8 +398,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-offload-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "Бесплатный хостинг приложений: разверните репозиторий Git или контейнер на действующем адресе HTTPS с собственным доменом."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "Хостинг приложения: опубликуйте репозиторий Git или контейнер в сети по активному адресу HTTPS. Ваше первое приложение бесплатно."
 
 #: includes/class-zinn-offload-promo.php:680
 msgid "Zinn® cloud servers"
